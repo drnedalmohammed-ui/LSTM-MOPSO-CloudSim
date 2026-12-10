@@ -1,0 +1,2 @@
+.venv/echo target/echo __pycache__/echo *.pycecho .pytest_cache/echo .idea/echo *.log
+results/*echo !results/lstm_mopso_integrated_readiness_rerun_20261130_*.csvecho !results/readiness_rerun_*.csvecho !results/synthetic_workload.csv
